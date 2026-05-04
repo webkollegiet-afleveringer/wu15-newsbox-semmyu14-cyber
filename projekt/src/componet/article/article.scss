@@ -1,0 +1,30 @@
+.article__box {
+    border-top: solid 1px rgb(197, 197, 197);
+    padding: 17px 24px;
+    display: flex;
+    gap: 1em;
+    align-items: center;
+}
+
+.article__img {
+    border-radius: 0.5em;
+    width: 72px;
+}
+
+.article__text-box {}
+
+.article__headline {
+    margin: 0;
+    font-size: 16px;
+    text-transform: capitalize;
+}
+
+.article__text {
+    margin: 0.3em 0 0 0;
+    font-size: 14px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+
+}

@@ -1,0 +1,26 @@
+.articleRoll__box {
+    border-top: 1px rgb(197, 197, 197) solid;
+    border-bottom: 1px rgb(197, 197, 197) solid;
+
+}
+
+.details::details-content {
+    block-size: 0;
+    transition: block-size 1s;
+}
+
+.articleRoll__summary {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 1em;
+}
+
+.articleRoll__arrow-- {
+    transform: rotate(0deg);
+    transition: 1s;
+}
+
+.articleRoll__box[open] .articleRoll__arrow-- {
+    transform: rotate(90deg);
+    block-size: auto;
+}

@@ -1,0 +1,15 @@
+.ArticleRollHeadline__box {
+    display: flex;
+    gap: 1em;
+    align-items: center;
+}
+
+.ArticleRollHeadline__logo {
+    width: 18px;
+    height: 26px;
+}
+
+.ArticleRollHeadline__headline {
+    text-transform: uppercase;
+    font-size: 16;
+}

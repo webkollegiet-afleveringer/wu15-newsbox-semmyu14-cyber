@@ -1,0 +1,12 @@
+.header__box {
+    display: flex;
+    gap: 1em;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1em;
+}
+
+.header__headline {
+    font-size: 24px;
+    font-weight: bolder;
+}

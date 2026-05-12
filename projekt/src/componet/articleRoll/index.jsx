@@ -5,7 +5,7 @@ import ArticleRollHeadline from "../../componet/articleRollHeadline"
 import { useEffect, useState } from 'react';
 
 
-export default function ArticleRoll() {
+export default function ArticleRoll({ catagory, articles }) {
 
     const [likedItems, setLikedItems] = useState(false);
     // skift Hjerte
@@ -31,10 +31,10 @@ export default function ArticleRoll() {
         <>
             <details className="articleRoll__box">
                 <summary onClick={() => handelHeartClick("name")} className='articleRoll__summary'>
-                    <ArticleRollHeadline />
+                    <ArticleRollHeadline catagory={catagory} />
                     <img className={'articleRoll__arrow--' + name} src={arrow} alt="" />
                 </summary>
-                <Article />
+                {articles.map(article => (<Article key={article.slug_name} article={article} key={article.title} />))}
             </details>
         </>
     )

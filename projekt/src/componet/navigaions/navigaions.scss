@@ -1,3 +1,11 @@
+@mixin iconStyle {
+    text-decoration: none;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+
+}
+
 .navigaions__box {
     box-shadow: 0px -11px 5px -3px rgba(0, 0, 0, 0.29);
     position: sticky;
@@ -13,7 +21,13 @@
 }
 
 .navigaions__link {
-    text-decoration: none;
+    color: #404040;
+    @include iconStyle();
+
+    &--active {
+        color: #4D861F;
+        @include iconStyle()
+    }
 }
 
 .navigaions__li {
@@ -25,8 +39,4 @@
 
 }
 
-.navigaions__icon {
-    width: 24px;
-    display: flex;
-    align-self: center;
-}
+.navigaions__icon {}

@@ -1,0 +1,26 @@
+.articleRollPopular__box {
+    border-top: 1px rgb(197, 197, 197) solid;
+    border-bottom: 1px rgb(197, 197, 197) solid;
+
+}
+
+.details::details-content {
+    block-size: 0;
+    transition: block-size 1s;
+}
+
+.articleRollPopular__summary {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 1em;
+}
+
+.articleRollPopular__arrow-- {
+    transform: rotate(0deg);
+    transition: 1s;
+}
+
+.articleRollPopular__box[open] .articleRollPopular__arrow-- {
+    transform: rotate(90deg);
+    block-size: auto;
+}
